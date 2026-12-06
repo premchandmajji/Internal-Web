@@ -1,0 +1,65 @@
+<html>
+<body>
+  <header>
+    <nav class="page" aria-label="Main navigation">
+      <a class="name" href="#top">M. Premchand</a>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page" id="top">
+    <div class="intro">
+      <div>
+        <div class="kicker">Student · First year</div>
+        <h1>Hi, I’m Premchand.</h1>
+        <p class="lead">I’m studying B.Tech in Computer Science and Engineering (AI &amp; ML). I’m at the start of my college journey and learning the basics of technology.</p>
+        <a class="button" href="#projects">See what I’m working on</a>
+      </div>
+      <img class="portrait" src="assets/premchand-photo.jpg" alt="M. Premchand">
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I chose CSE with AI and ML because I’m interested in how computers can solve problems and how new technology is made.I had won medal in marathon racing and i completed course of "AGENTIC AI FUNDAMENTALS" I’ll update this page as I gain experience.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="education">
+        <table aria-label="Student details">
+          <tbody>
+            <tr><th scope="row">Name</th><td>M. Premchand</td></tr>
+            <tr><th scope="row">Year</th><td>First year</td></tr>
+            <tr><th scope="row">Degree</th><td>Bachelor of Technology (B.Tech)</td></tr>
+            <tr><th scope="row">Course</th><td>Computer Science and Engineering</td></tr>
+            <tr><th scope="row">Specialization</th><td>Artificial Intelligence &amp; Machine Learning</td></tr>
+            <tr><th scope="row">Email</th><td><a href="mailto:premchandmajji2008@gmail.com">premchandmajji2008@gmail.com</a></td></tr>
+            <tr><th scope="row">Phone</th><td>******7337</td></tr>
+            <tr><th scope="row">Aadhaar</th><td>Masked for privacy (last four digits: 4543)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="education">
+        <small>Currently studying · First year</small>
+        <h3>Bachelor of Technology (B.Tech)</h3>
+        <p class="muted">Computer Science and Engineering (Artificial Intelligence &amp; Machine Learning)</p>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>If you’d like to get in touch, you can email me here:</p>
+      <a href="mailto:premchandmajji2008@gmail.com">premchandmajji2008@gmail.com</a>
+    </section>
+  </main>
+  <footer>
+    <div class="page">© <span id="year"></span> M. Premchand · Made as a student portfolio</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

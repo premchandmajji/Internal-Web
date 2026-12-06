@@ -1,0 +1,106 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The portfolio of M. Premchand, a first-year B.Tech CSE (AI & ML) student.">
+  <title>M. Premchand — My Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #f7f8fb;
+      color: #202b3c;
+      font: 16px/1.7 "Segoe UI", Arial, sans-serif;
+    }
+    a { color: #2857a4; }
+    .page { width: min(940px, calc(100% - 36px)); margin: 0 auto; }
+    header { padding: 21px 0; border-bottom: 1px solid #dce2eb; }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .name {
+      color: #202b3c;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .links { display: flex; gap: 22px; }
+    .links a {
+      color: #627087;
+      font-size: .94rem;
+      text-decoration: none;
+    }
+    .links a:hover { color: #2857a4; }
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr 240px;
+      align-items: center;
+      gap: 50px;
+      padding: 76px 0 70px;
+    }
+    .kicker { color: #2857a4; font-size: .9rem; font-weight: 600; }
+    h1 {
+      margin: 8px 0 12px;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.12;
+      letter-spacing: -.04em;
+    }
+    .lead { max-width: 620px; color: #627087; font-size: 1.08rem; }
+    .portrait {
+      width: 220px;
+      height: 275px;
+      object-fit: cover;
+      object-position: center 28%;
+      border: 5px solid #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 22px #1a2c481a;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 9px 15px;
+      border: 1px solid #2857a4;
+      border-radius: 6px;
+      background: #2857a4;
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .button:hover { background: #1e478c; }
+    section { padding: 42px 0; border-top: 1px solid #dce2eb; }
+    h2 { margin: 0 0 14px; font-size: 1.7rem; letter-spacing: -.02em; }
+    h3 { margin: 0 0 5px; font-size: 1.08rem; }
+    p { margin: 0 0 12px; }
+    .muted, .education small, .project small, footer { color: #627087; }
+    .education, .project {
+      padding: 18px 20px;
+      background: #fff;
+      border: 1px solid #dce2eb;
+      border-radius: 9px;
+    }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td {
+      padding: 12px 14px;
+      border: 1px solid #dce2eb;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { width: 30%; background: #f7f8fb; }
+    footer {
+      padding: 18px 0 26px;
+      border-top: 1px solid #dce2eb;
+      font-size: .9rem;
+    }
+    :focus-visible { outline: 3px solid #82a9e8; outline-offset: 3px; }
+    @media (max-width: 650px) {
+      .intro { grid-template-columns: 1fr; gap: 26px; padding: 52px 0; }
+      .portrait { width: 180px; height: 225px; grid-row: 1; }
+      nav { align-items: flex-start; flex-direction: column; }
+      .links { flex-wrap: wrap; gap: 15px; }
+      section { padding: 34px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+  </head>
+  </html>
